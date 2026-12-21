@@ -1,5 +1,5 @@
 import { ScrollStory } from "@/components/ScrollStory";
-import { ContactForm } from "@/components/ContactForm";
+import { QuoteQuiz } from "@/components/QuoteQuiz";
 import { SiteHeader } from "@/components/SiteHeader";
 import { MobileActionBar } from "@/components/MobileActionBar";
 import { PlanButton } from "@/components/PlanButton";
@@ -406,7 +406,7 @@ export function HomePage() {
               <ClockIcon /> {site.hours}
             </p>
           </div>
-          <ContactForm />
+          <QuoteQuiz />
         </div>
       </section>
 

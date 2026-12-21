@@ -53,5 +53,5 @@ To go back to the drawn house, render `<ScrollStory config={houseScene}><HouseSc
 
 ## Before launch
 
-- Wire `components/ContactForm.tsx` to the builder's email or CRM (it only shows a thank-you right now).
+- Wire `components/QuoteQuiz.tsx` to the builder's email or CRM (it only shows the result right now). It already scores each lead Hot, Warm or Nurture in the `lead_rating` field.
 - Replace placeholder phone, email and highlights with the builder's real details.
